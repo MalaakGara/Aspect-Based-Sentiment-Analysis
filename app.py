@@ -33,8 +33,9 @@ with tab_overview:
     percent = st.checkbox("Show percentages")
 
     counts = view.groupby(["aspect", "sentiment"]).size().reset_index(name="count")
-    fig = px.bar(counts, x="aspect", y="count", color="sentiment",
-                 color_discrete_map=COLORS, barnorm="percent" if percent else None)
+    fig = px.bar(counts, x="aspect", y="count", color="sentiment", color_discrete_map=COLORS)
+    if percent:
+        fig.update_layout(barnorm="percent")
     st.plotly_chart(fig, use_container_width=True)
 
     col1, col2 = st.columns(2)
@@ -49,7 +50,8 @@ with tab_groups:
 
     counts = view.groupby(["group", "aspect", "sentiment"]).size().reset_index(name="count")
     fig = px.bar(counts, x="aspect", y="count", color="sentiment", facet_col="group",
-                 color_discrete_map=COLORS, barnorm="percent")
+                 color_discrete_map=COLORS)
+    fig.update_layout(barnorm="percent")
     st.plotly_chart(fig, use_container_width=True)
     st.caption("The Allociné dataset has no film titles: groups are the original review labels.")
 

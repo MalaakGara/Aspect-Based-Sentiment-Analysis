@@ -1,0 +1,117 @@
+review_id,aspect,sentiment,evidence
+1,scenario,positive,Un scénario original et brillamment écrit
+1,acteurs,positive,deux acteurs géniaux ; Le reste du casting est de haute facture
+1,autre,negative,elle ne me semble de toute façon pas nécessaire
+1,scenario,negative,Le dénouement ne m'a pas vraiment convaincu
+2,musique,positive,Une comédie musicale digne de ce nom
+2,autre,positive,Roméo et Juliette peut s'adapter à toutes les sauces
+3,scenario,positive,Elle ne dénature en rien le premier film
+3,scenario,positive,l'histoire
+3,musique,positive,J'ai adoré les chansons
+3,autre,positive,un agréable moment
+3,autre,positive,simplement de nous faire rêver
+4,acteurs,positive,Miss Julia joue aussi bien
+4,scenario,positive,ce film traite d'un vrai problème de fond dans la société actuelle
+4,acteurs,positive,très bien interprété par Ben
+4,autre,positive,ce film émouvant
+5,image,positive,magnifique décor
+6,scenario,negative,la médiocrité du scénario aussi prétentieux que vide
+6,acteurs,negative,la fausseté du jeu
+6,autre,negative,grossièrement provocateur et inlassablement érotique
+6,realisation,positive,un cinéaste malgré tout talentueux
+7,acteurs,negative,une interprétation inégale de la part des comédiens
+7,musique,positive,la merveilleuse BOF
+7,scenario,positive,une histoire touchante et profonde
+7,realisation,positive,une réalisation sans failles
+8,acteurs,negative,mauvais jeu des acteurs
+8,acteurs,positive,seul Stephen Rea se sort honorablement
+8,scenario,negative,il devient hélas vite guignolesque
+8,autre,negative,très mauvaise VF
+9,scenario,positive,L'intrigue tient la route ; les situations sont cohérentes
+9,acteurs,positive,le jeu d'acteur plutôt bon
+10,realisation,positive,Claude Miller fait preuve d'une grande habileté
+10,acteurs,neutral,La confrontation entre Patrick Dewaere et Patrick Bouchitey laisse un souvenir glacial
+11,acteurs,negative,Des acteurs/actrices proprement insupportables ; un regard et une diction déplorable
+11,scenario,negative,Un film aussi ennuyeux
+12,musique,negative,des expérimentations instrumentales pas mal insupportables
+12,realisation,positive,quelques fulgurances de réalisation intéressantes ; des plans esthétiquement bien pensés
+12,scenario,negative,davantage de tentatives scénaristiques quasi mutiques
+13,autre,positive,Le personnage qui m'a le plus touché est la mère de Adam
+14,duree,negative,Interminable
+14,realisation,negative,des plans fixes de 3 minutes sur une bougie
+14,scenario,negative,Aucun message interessant en arrière-plan
+15,musique,positive,l’inoubliable musique de Michel Magne
+15,acteurs,positive,le talent de Louis de Funès
+15,scenario,positive,une divertissante comèdie policière ; Une course poursuite sur les chapeaux de roue
+16,image,positive,magnifiquement photographiée
+16,realisation,positive,réalisée avec des mouvements de caméras très étudiés
+17,realisation,negative,une mise en scène hâtive ; une réalisation grossière
+17,musique,negative,un John Williams qui nous crève les tympans
+17,acteurs,negative,une Michelle Yeoh une fois de plus bien fade
+17,image,positive,un certain raffinement esthétique
+17,scenario,negative,ne parvient jamais à transcender l'histoire
+18,scenario,positive,retrace avec réalisme la résistance des derniers apaches
+18,image,positive,des décors somptueux
+18,acteurs,positive,Chuck Connors est très convaincant
+19,scenario,negative,une intrigue pas du tout crédible
+19,acteurs,negative,un fade Franck Villard ; tous mal employés
+19,realisation,negative,L'absence de rythme et de suspense
+19,acteurs,positive,Louise Carletti grâce à son énergie et une ou deux bonnes répliques arrivent à sauver quelques instants
+20,scenario,negative,C'est niais ; ça dégouline de patriotisme ; ça accumule les scènes tire-larmes
+20,image,positive,les effets spéciaux sympas
+20,autre,positive,l'humour qui se dégage malgré tout
+21,musique,positive,sa playlist de classiques du jazz ainsi que quelques morceaux de musique classique
+21,scenario,negative,le scénario ne stupéfie pas par son originalité ; on n'est jamais véritablement surpris
+21,realisation,negative,une réalisation pauvre
+21,image,negative,La photographie suréclairée est franchement laide
+21,acteurs,positive,l'excellent Colin Firth ; Eileen Atkins est amusante
+22,realisation,positive,un visionnaire hors pair avec un univers propre à lui
+22,scenario,positive,Les 2 mondes littéraires et cinématographiques s'associent pour notre plus grand plaisir
+22,acteurs,positive,une performance magistrale ; David Thewlis et Tilda Swinton sont également prodigieux
+22,autre,positive,"avec l'humour, certes, mais surtout la tendresse"
+23,scenario,negative,trop poncifs
+23,acteurs,negative,"DURIS, pas terrible en ANGLAIS"
+24,scenario,negative,le scénario enchaîne trop facilement les rebondissements
+24,acteurs,positive,le jeu des acteurs pour sauver le tout
+24,realisation,positive,la mise en scène pour sauver le tout
+24,scenario,positive,l'idée de fond est très bonne
+25,scenario,positive,Conte satirique ; ne manquant pas d'humour
+26,scenario,positive,c’est un docu-fiction qui m'a tenu en haleine à la manière d'un polar
+26,image,positive,"l’esthétique de ce film (lumière, cadrage ; de magnifiques photos)"
+26,musique,positive,bande sonore
+28,scenario,positive,Le film est assez original ; bien des surprises attendent tout le personnel de garde
+29,scenario,negative,j'ai l'impression qu'il est impénétrable tout court
+30,scenario,positive,"Humour, action et (un peu d') émotion sont au rendez-vous"
+33,scenario,negative,il n avais pas sans arrêt le je sort avec toi o puis non o piis si pendant tt le film
+34,scenario,negative,on n'arrive pas à entrer vraiment dans le vif du sujet ; on est sans cesse coupés par des réflexions techniques
+34,scenario,positive,"quelques scènes prenantes, choquantes ou émouvantes"
+35,scenario,negative,"Scénario faible sans suspense, absence de tension dramatique et d’émotion"
+35,acteurs,negative,les personnages sont des caricatures de gangsters interprétées sans aucune finesse
+36,scenario,positive,une intrigue passionnante
+36,image,positive,Une animation magnifique mêlant aspect cartoon et réalisme
+36,image,positive,des scènes d'action époustouflantes ; bien mises en valeur par la 3D
+38,acteurs,positive,Matt Dillon est plus crédible que David Duchovny dans le rôle de Bukowski
+38,scenario,positive,"Une oeuvre originale, très fidèle aux livres"
+38,musique,positive,"du Johannes Brahms, le compositeur préféré de Bukowski"
+40,musique,positive,Bonne musique
+40,acteurs,positive,acteurs attachant
+40,autre,positive,Univers de la dance et de la musique mis en avant
+41,acteurs,positive,Jean-Paul Belmondo est magistral ; Bruno Cremer est intriguant dans son rôle
+41,realisation,positive,La réalisation ne laisse aucune faille
+41,realisation,positive,le rythme ne laisse pas une seule seconde d'ennui
+42,scenario,negative,le scénario nunuche ; l'humour assez lourde
+42,acteurs,negative,les acteurs amateurs
+44,acteurs,positive,"Ce film m'a intrigué et séduit, autant que Jeanne Balibar"
+45,scenario,negative,Une comédie assez faiblarde qui a mal vieilli
+45,acteurs,positive,quelques situations amusantes grâce à Gérard Jugnot
+46,scenario,positive,Un chef d'oeuvre parodique ; reprend avec habileté des thématiques proches de Soleil vert
+47,realisation,positive,il renforce le côté pessimiste de l'avenir esquissé par Verhoeven
+47,acteurs,positive,Peter Weller l'occasion d'élargir le personnage
+47,image,positive,de bons fx qui permettent un fight de robots très jouissif
+49,acteurs,positive,Le casting est parfait ; tous de sublimes prestations
+49,scenario,positive,L'histoire est émouvante et intense
+49,realisation,positive,une très bonne réalisation
+49,musique,positive,une bande-son judicieusement choisie
+50,acteurs,positive,Les acteurs sont vraiment excellents ; crédibles de bout en bout et très attachants
+50,scenario,positive,L'histoire est efficace et très bien menée
+50,musique,positive,Les musiques sont excellentes

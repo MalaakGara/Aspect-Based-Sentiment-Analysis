@@ -1,0 +1,582 @@
+review_id,aspect,sentiment,evidence
+1,acteurs,positive,un très bon jeu d'acteur
+1,realisation,positive,L'esthétique de l'image
+1,musique,positive,aucun jugement politique
+1,image,positive,L'esthétique de l'image
+2,scenario,positive,tout simplement hilarant!!! le film qui m'a fait le plus rire
+6,scenario,positive,l'intrigue tient la route
+6,acteurs,positive,le jeu d'acteur plutôt bon
+6,realisation,positive,"un savant mélange de la saison 1 de ""american horror story"" et du film ""les autres"""
+7,scenario,positive,"grâce à une mise en scène plus aboutie que jamais, et des situations rocambolesques"
+7,acteurs,positive,l'éternel génie comique de Laurel et Hardy
+7,realisation,positive,grâce à une mise en scène plus aboutie que jamais
+7,musique,positive,"des hymnes comme ""Honolulu Baby"" ou encore celui des ""Sons of the Desert"" se sont vu adoptés auprès des fans"
+7,image,positive,des situations rocambolesques
+8,scenario,negative,on s'ennuit pendant tout le film
+10,acteurs,positive,Miss Julia joue aussi bien que dans le film ma meilleure ennemie
+10,scenario,positive,ce film traite d'un vrai problème de fond dans la société actuelle
+11,acteurs,positive,Benoît Magimel MAGISTRAL. Il pourrait jouer tout le film avec uniquement les expressions de son visage. Bravo
+12,scenario,negative,L'histoire est sans intérêt
+12,musique,negative,la bande originale fait mal au crâne
+12,acteurs,negative,les protagonistes sont agaçants
+14,scenario,negative,les mêmes stéréotypes
+14,musique,negative,musique affreuse
+16,scenario,positive,un scénario prenant
+16,realisation,positive,un mouvement de caméra ciruclaire très beau
+16,musique,positive,un thème musical travaillé
+16,image,positive,le style visuel de Fulci est de toute façon très particulier et peu commun
+17,acteurs,positive,F.chau et De bonna sont plein de vérité comme les familles
+17,scenario,positive,"très bon film, frais et envoûtant"
+18,duree,positive,"Vraiment un bon film qui m'a bien étonné, à voir ou à revoir."
+23,scenario,neutral,des scènes trop froides
+23,acteurs,positive,une grande Charlotte Ayana
+24,scenario,positive,"l'inquiétude règne. Pas de grosse SF débridée, sur un fond fantastique le scénario se déroule lentement et posément"
+24,acteurs,positive,la belle Zooey Deschanel dans les magnifiques paysages calmes du New Jersey
+24,realisation,positive,c'est bien filmé
+24,image,positive,Du vent dans une plante verte et nous somme scothés ! Un climat particulier inspiré de ceux de la quatrième dimension
+25,acteurs,negative,"malgré quelques scènes prenantes, choquantes ou émouvantes je n'ai pas apprécié !!!"
+26,scenario,negative,celles qui gravitent autour sont sans intérêt et n'apportent pas grand chose au final.
+26,acteurs,positive,"Isabelle Huppert se dévoile entièrement, sans gêne pour les besoins du film et j'avoue qu'elle est très bonne dans son rôle."
+26,realisation,negative,La réalisation n'est pas extraordinaire.
+26,duree,negative,"Le rythme est assez lent, peut-être pour garder celui du livre."
+27,realisation,positive,la réalisation de Ron Howard est particulièrement réussie à ce niveau
+27,image,positive,"ce long-métrage n'est pas pour autant un banal film d'aventures. D'abord, la reconstitution est très soignée."
+28,scenario,positive,un film abouti au suspense intense.
+28,acteurs,neutral,Tom Hanks
+28,realisation,positive,un film abouti au suspense intense.
+29,acteurs,positive,"Pierre Richard, même dans un second rôle."
+30,duree,neutral,Pas assez pour être encore impressionner à chaque fois que je le revois!
+30,scenario,positive," Une grandissime fresque adapté du célèbre roman, avec des décors magnifiques, une superbe histoire et une distribution très bien faite!!"
+31,scenario,negative,Le scénario est indigent au possible.
+31,acteurs,negative,Il est difficile de juger des acteurs dans ces conditions.
+31,realisation,negative,"La mise en scène est affligeante de bêtise, ça en est même difficile a croire par moments."
+31,musique,negative,La sauce ne prend vraiment pas.
+31,image,negative,La 3D n'aide pas non plus vu que tout à l'image est déjà très sombre.
+33,scenario,negative,dialogues littéraires et improbables
+33,acteurs,negative,comédiens impeccables
+33,realisation,negative,mise en scène théâtrale
+33,duree,negative,on s'ennuie beaucoup
+34,scenario,negative,c est un film assez moyen
+34,duree,negative,dommage car sa aurait pu être un gilm assez bon si il n avais pas sans arrêt le je sort avec toi o puis non o piis si
+35,scenario,positive,un film absolument incroyable
+35,acteurs,positive,prestation de Modine j'en suis toujours bouche bée
+35,realisation,positive,vraiment un chef d'oeuvre
+36,scenario,positive,"Un peu amusant dans le style des premiers films de réalisateurs comme Peter Jackson mais eux c'étaient dans les années 80, le but était de faire rétro?"
+37,scenario,negative,Film plat sans interet
+38,scenario,negative,"c'est trop sombre, trop noir dans le fond comme dans la forme."
+38,realisation,negative,"c'est trop sombre, trop noir dans le fond comme dans la forme."
+38,image,negative,"c'est trop sombre, trop noir dans le fond comme dans la forme."
+39,duree,positive,Navet : +1
+41,scenario,positive,plonge dans son quotidien plus profond
+42,scenario,negative,sans intérêt
+42,acteurs,negative,Amalric est au casting j'aurais du me douter...Franchement non !!!
+42,duree,negative,C'est plus à refaire !
+46,duree,negative,"Interminable ( des plans fixes de 3 minutes sur une bougie, bon courage ) !"
+46,scenario,negative,Aucun message interessant en arrière-plan...
+47,scenario,positive,Un des mes films d'animation favori !
+47,realisation,positive,Un succés !!!
+48,realisation,positive,la mise en scène de Max Ophuls est brillante
+48,acteurs,positive,certains numéros d'acteurs excellents
+48,duree,neutral,ce film est tout de même très inégal
+49,scenario,negative,"La gamine de même pas 13 ans est soit, précoce, mais ce n'est pas crédible une seule seconde."
+49,acteurs,negative,"Un mec lui plait, direct, tac elle l'embrasse."
+49,realisation,negative,Les réalisateurs auraient peut être pu faire une bonne chose.
+50,scenario,neutral,histoire un peu banal
+51,scenario,positive,c'est un des films les plus drôles de l'année 2008
+51,acteurs,positive,Les acteurs de ce film sont à peu près tous parfait
+51,realisation,positive,"ce film, Mo'nique n'est pas loin d'être la meilleure actrice du film"
+51,duree,positive,ce n'est même pas long
+52,duree,negative,ce film provoque l'ennui le plus total sur la durée.
+52,acteurs,negative,un rôle très important dans la carrière de Rachel Weisz.
+53,scenario,positive,ce très joli drame sentimental
+53,acteurs,positive,l'actrice qui joue le rôle de Ziki est particulièrement belle et lumineuse
+53,duree,negative,car on aimerait bien rester davantage en présence de ces deux jeunes filles
+53,musique,positive,la musique qui accompagne ce film est très bien choisie
+53,realisation,positive,"le film est à la fois dynamique, coloré et très délicat"
+54,scenario,negative,sous prétexte d'être original se permet d'être chiant et soporifique.
+55,scenario,positive,Dead Shadows est un film que je conseille à toute personne ayant envie de se dépayser du marasme ambiant entourant le cinema Français.
+55,acteurs,positive,Les acteurs font bien leur boulot
+55,realisation,positive,"il n'est pas exempt de défaut certes, mais est particulièrement sympathique, et plutôt bien foutu même"
+55,musique,positive,la zic est super cool
+55,image,positive,Quelle intro mes amis!! Ça fait plaisir à voir!
+56,scenario,positive,"ce film, je ne l'ai pas moins trouvé tout à fait génial."
+56,acteurs,positive,"Chace Crawford, Emma Roberts, Zoe Kravitz et Rory Culkin sortent quand même du lot."
+56,musique,positive,"Passionnant, choquant, esthétiquement cohérent et magnifique, juste génial."
+56,image,positive,"esthétiquement cohérent et magnifique, juste génial."
+57,scenario,negative,on se perd un peu
+57,acteurs,negative,les acteurs sont des amateurs
+57,duree,negative,on finit très vite par s'ennuyer
+58,scenario,negative,moins de réflexions explicites et davantage de tentatives scénaristiques quasi mutiques
+58,realisation,negative,techniquement toute la piste son est ajoutée en post prod un peu à l'arrache
+58,musique,negative,"des expérimentations ""instrumentales"" pas mal insupportables"
+60,scenario,positive,Scénario efficace et originale
+60,acteurs,positive,La ribambelle d acteurs est super
+60,realisation,positive,intéressant même bien mis en scène
+61,scenario,positive,Ce film m'a intrigué et séduit
+61,acteurs,positive,"Jeanne Balibar, découverte à cette occasion."
+63,scenario,negative,scénario pathétique ou tous est prévisible
+64,scenario,positive,"C'est drôle, et ça reprend avec habileté des thématiques proches de Soleil vert."
+67,scenario,negative,le hasard fait étrangement les choses...
+67,acteurs,positive,Matthew Broderick et la délicieuse Meg Ryan forment cependant un bon duo
+67,realisation,negative,ceci en passant par des gags dignes d'une cour maternelle
+67,image,negative,le comble du voyeurisme malsain
+67,duree,negative,c'est ce qui gêne principalement dans Addicted to Love
+68,scenario,positive,ce film particulièrement entraînant
+68,acteurs,positive,De Sica chauffeur de voiture
+68,realisation,positive,tournè dans de jolis dècors naturels
+68,image,positive,de jolis dècors naturels
+69,scenario,negative,l'histoire est ringarde à souhait
+69,acteurs,negative,"Robert Taylor est monolithique, Ava Gardner sous exploitée"
+69,realisation,negative,le réalisateur n'a rien fait pour rendre passionnante
+69,duree,negative,aucune
+70,musique,positive,A VOIR !!!
+71,duree,negative,"la route est longue, trop longue, bien trop longue"
+71,scenario,negative,"les rencontres qui auraient dû donner tout le sel au film sont au final plutôt rares, pas forcément marquantes ou trop peu développées"
+72,duree,negative,le manque de moyens criant de ce film prend le spectateur à la gorge
+73,scenario,positive,l'histoire est bien construite
+73,acteurs,positive,2 grands acteurs au casting
+73,scenario,negative,ce film n'a pas marché
+74,musique,positive,Bonne musique
+74,acteurs,positive,acteurs attachant
+74,scenario,neutral,A voir !
+75,scenario,negative,un scénario creux et stupide
+75,acteurs,negative,des acteurs plus que mauvais
+77,scenario,neutral,scénario nunuche
+77,acteurs,negative,acteurs amateurs
+78,acteurs,negative,grâce à Gérard Jugnot.
+80,realisation,positive,Admirablement filmé.
+80,scenario,neutral,"Chacun peut se poser des questions, essayer d'y trouver des réponses."
+81,realisation,positive,c'est du tres grand cinema
+82,scenario,positive,"Emouvant, intelligent, profond."
+82,image,positive,Magnifique photo
+83,scenario,negative,le scénario trop simpliste
+83,acteurs,negative,les acteur sont nul
+84,scenario,negative,La mise en scène fait vraiment dans l'amateurisme bas de gamme
+84,acteurs,negative,Le casting est royalement mauvais
+84,realisation,negative,La mise en scène fait vraiment dans l'amateurisme bas de gamme
+86,scenario,negative,"Plus nul, tu meurs ! Une honte de faire des films aussi mauvais !"
+87,scenario,negative,Deux heures moins le quart avant Jésus Christ était beaucoup plus drôle et mieux sentie.
+87,acteurs,negative,"On ne peut guère mettre plus d'une étoile,et encore uniquement pour les nombreuses jolies filles dénudées ou en costume sexy..."
+87,realisation,negative,Deux heures moins le quart avant Jésus Christ était beaucoup plus drôle et mieux sentie.
+87,image,negative,Deux heures moins le quart avant Jésus Christ était beaucoup plus drôle et mieux sentie.
+88,scenario,negative,histoire prévisible
+88,acteurs,negative,comédiens inexpérimentés
+89,scenario,negative,"ce premier film est raté, c'est dû au manque de moyen"
+89,acteurs,negative,interprétation plus que moyenne
+89,realisation,negative,manque d'objéctivité dans bon nombre de scènes
+91,scenario,positive,C'est un film authentique.
+91,acteurs,positive,Matt Dillon est plus crédible que David Duchovny dans le rôle de Bukowski
+91,realisation,positive,C'est un film authentique.
+92,acteurs,positive,Treat Williams s'est arrangé avec le temps...
+93,realisation,negative,Je n'ai pas trouvé la réalisation passionnante.
+93,duree,negative,c'est un peu long et presque ennuyeux.
+94,scenario,positive,Un des meilleurs films policier français.
+94,acteurs,positive,Jean-Paul Belmondo est magistral comme à son habitude.
+94,realisation,positive,La réalisation ne laisse aucune faille et le rythme ne laisse pas une seule seconde d'ennuie.
+95,scenario,negative,"scénario à deux sous, prise au piège"
+96,scenario,negative,un sentiment de déja vu
+96,acteurs,negative,je n'ai pas véritablement accroché
+96,realisation,negative,"le début du film est mal tourné, c'est une sorte de désordre"
+97,scenario,positive,dècors superbes de Wakhèvitch
+97,acteurs,positive,Bernard Blier et les clins d'oeil appuyès de Marcel Dalio
+97,realisation,positive,dècors superbes de Wakhèvitch
+97,image,positive,dècors superbes de Wakhèvitch
+98,scenario,negative,"c'est mal tourné, mal scénarisé"
+98,acteurs,positive,heureusement que c'est bien joué
+98,realisation,negative,"c'est mal tourné, mal scénarisé"
+98,musique,negative,"c'est mal tourné, mal scénarisé"
+98,image,negative,"c'est mal tourné, mal scénarisé"
+98,duree,negative,"c'est mal tourné, mal scénarisé"
+99,acteurs,positive,chacun des personnages
+100,scenario,negative,"le scénario semble fade et complétement vide , on dirait même pas qu'il y a de scénario tout simplement"
+100,acteurs,positive,le seul truc positif serait le casting qui est correct
+100,realisation,negative,comme si tout été écrit au fur et a mesure que la réalisation avançait
+100,duree,negative,c'est vraiment ennuyeux sur la fin
+102,realisation,negative,cruelle
+103,scenario,negative,"Passez au large si vous ne voulez pas perdre du temps, sinon regardez le avant de dormir"
+103,acteurs,negative,Tom Sellek est tres bon dans Magnum mais là il est assez au dessous !
+105,scenario,positive,"Conte satiryque ou un Dieu invisible, ne manquant pas d'humour, a le dernier mot: le miracle a lieu à Lourdes!"
+105,acteurs,neutral,"ne géne pas tant les catholiques, que les niais et comédiens d'eux même"
+106,scenario,negative,une attente un peu longue
+106,duree,negative,une attente un peu longue
+107,scenario,negative,l'histoire est réel et méritais mieux!
+107,duree,negative,du debut a la fin
+108,acteurs,negative,comment elle a eu la prétention d'incarner une chanteuse de tango ?
+108,musique,negative,une honte pour toutes les chanteuses de tango et les chanteuses tout court !!!
+110,scenario,negative,"l'idée de départ laissait présager un bon petit thriller horrifique, mais il devient hélas vite guignolesque"
+110,acteurs,negative,seul Stephen Rea se sort honorablement de cette - mauvaise - série B.
+111,duree,negative,Film trop mou et trop lent pour attirer l'attention et c'est dommage !!
+111,scenario,negative,Ce looser mal dans sa peau avait de quoi passionner mais non rien à faire...
+112,scenario,neutral,un scénario déjà vu (je pense notamment à Pearl Harbor)
+112,acteurs,positive,"Tobey Maguire, Jake Gyllenhall et la magnifique Natalie Portman"
+112,realisation,positive,une très bonne réalisation
+112,musique,positive,une bande-son judicieusement choisie
+113,scenario,negative,"Un film sans intérêt, sans gags réussis, sans surprise."
+113,acteurs,negative,A oublier!!
+113,realisation,negative,Un film qui endort
+113,musique,negative,Un film qui endort et qui est très loin d'être passionant et d'être écrit.
+114,scenario,positive,"l'humour, certes, mais surtout la tendresse (notamment la dernière scène phénoménale)"
+114,acteurs,positive,LA révélation du siècle. Et l'acteur autrichien nous sort une nouvelle performance magistrale avec une sensibilité que je ne lui avais encore jamais vue.
+115,scenario,positive,Un film très réaliste avec des scènes réalistes.
+115,duree,negative,ce film a été interdit aux -16 ans
+116,scenario,neutral,"histoire passionnante en elle même mais un film plat et pas très intéressent néanmoins, dommage."
+117,acteurs,negative,une perte de temps
+118,scenario,negative,les histoires semblent un peu vaines à force de vouloir entretenir du mystère
+118,realisation,negative,trop vouloir entretenir du mystère on fini par ne plus être explicite
+118,image,positive,"décors, costume, mise en scène sont très réussis"
+119,scenario,positive,Beaucoup d'humanité dans cette histoire de deux personnes estropiées physiquement et psychologiquement.
+120,duree,negative,"Unique bémol, tout va très très vite et le film est plutôt court ;"
+121,scenario,negative,Une suite avec toujours des gags à répétitions.
+123,realisation,positive,La force du métrage réside dans la simplicité avec laquelle Mamoru Hosoda conte son histoire.
+123,image,positive,L'animation subtil et classique
+124,scenario,positive,très bonne comédie
+126,scenario,positive,le scénario de Mr Luc Besson est brillant
+126,realisation,positive,la réalisation est sans fausses notes
+126,musique,positive,la BO est à couper le souffle
+128,duree,negative,52 minutes (sur les 83 qui composent le dit film)
+128,scenario,negative,c'est NUL
+129,scenario,positive,"Drôle, mélancolique, tragique et pathétique, le nouveau long-métrage de la grande réalisatrice-actrice Valeria Bruni Tedeschi est étourdissant de talent."
+129,acteurs,positive,"Actrices est un film personnel, mais pas seulement."
+129,realisation,positive,"La réalisatrice nous parle, elle nous fait vivre, le coeur battant et la tension omniprésente."
+130,image,positive,les paysages féeriques vont de paire avec la beauté de ces animaux sauvages.
+131,acteurs,negative,les acteurs (à l'exception de Jean-Pierre Cassel) ont tous un jeu outré.
+131,scenario,negative,le sujet - brulant - méritait mieux que cette niaiserie sans consistance.
+132,scenario,negative,Rien de nouveau sous le soleil !
+132,acteurs,negative,rien
+132,realisation,negative,rien
+132,musique,negative,rien
+132,image,negative,rien
+132,duree,negative,rien
+133,realisation,positive,Ford décortique le système tout en livrant une belle critique sur la vieillesse et la solitude.
+135,scenario,positive,"riche en couleur, à l'histoire émouvante, avec ses rebondissements"
+135,acteurs,positive,Les acteurs sont parfaits
+135,realisation,positive,Du très bon cinéma !!!
+137,scenario,positive,"Une belle ballade crépusculaire et nostalgique, entre mélodrame et polar."
+137,acteurs,positive,tous brillamment interprétés
+137,realisation,positive,"la dimension mentale du film a une vraie force, avec ces flashbacks qui se mêlent subtilement à la narration présente"
+138,scenario,positive,difficile de ne pas être enthousiasmé par ce film qui est vraiment réussi et plaisant.
+138,duree,neutral,difficile de ne pas être enthousiasmé par ce film qui est vraiment réussi et plaisant.
+139,scenario,positive,Son absence se fait ressentir à travers les personnages notamment celui d'Emmanuel Beart qui livre ici une grande prestation.
+139,acteurs,positive,Emmanuel Beart qui livre ici une grande prestation.
+139,realisation,positive,une mise sobre et juste ce qu'il faut d'artifice.
+139,duree,positive,un bon petit film
+140,scenario,negative,un scénario grotesque
+140,image,negative,des images d'une laideur inqualifiable
+141,duree,negative,globalement assez vide
+142,scenario,negative,C'est affligeant de niaiserie et de morale américaine de base.
+143,duree,neutral,1H33...
+143,scenario,positive,Bon film historique...
+143,acteurs,positive,La méfiance de Louis 11 est incroyable...
+143,image,positive,Beaux costumes.
+144,scenario,negative,le scénario est mince
+144,acteurs,negative,difficile de comprendre comment autant d'acteurs connus ont pu participer à ce film qui est vraiment mauvais
+144,realisation,negative,la mise en scène catastrophique (c'est mal filmé et on ne sait jamais exactement où sont placés les protagonistes les uns par rapport aux autres)
+144,duree,negative,on arrive à trouver le temps long alors que le film est court !
+145,scenario,positive,l'aspect proprement policier est très mis en valeur.
+145,acteurs,positive,Fandor y fait beaucoup penser à Rouletabille
+145,realisation,positive,la forme feuilletonesque permet d'explorer les différentes facettes de la fiction dramatique.
+146,realisation,positive,"Tout va a l'essentiel,et il gomme les passages inutiles ce qui n'arrivait pas a faire jusque la dans les autres films."
+146,image,positive,de plus l'animation et splendide tout comme les éclairages.
+147,image,negative,l'image présente sur la jaquette !
+148,scenario,negative,Décevant et vite ennuyeux.
+148,duree,negative,vite ennuyeux.
+149,scenario,negative,une seule seconde une intrigue
+150,scenario,negative,"l histoire est convenu (comme souvent dans ce type de film),"
+150,musique,negative,"les scènes de danse son mauvaise également pas d'originalité, du déjà vu..."
+150,duree,negative,Passez votre chemin.
+151,duree,neutral,pas le temps de s ennuyer
+152,scenario,negative,"Les deux premiers tiers du film manquent cruellement de rythme, et se contentent d'aligner des gags potaches sans intérêt,"
+152,acteurs,negative,Randy Quaid est assez fatiguant en simplet ahuri.
+152,realisation,negative,"Les deux premiers tiers du film manquent cruellement de rythme, et se contentent d'aligner des gags potaches sans intérêt,"
+153,scenario,positive,un agréable moment
+153,musique,positive,j'ai adoré les chansons
+154,realisation,positive,"la mise en scène est serrée, solide, précise"
+154,image,positive,les personnages sont attachants et ne sont jamais jugés
+155,scenario,positive,Un collector.
+156,scenario,neutral,qui mise peut-être un peu trop sur les clichés et la violence.
+156,duree,neutral,ce film tend à être connu ou au moins être reconnu.
+157,scenario,positive,"une histoire très touchante, comment ne pas pleurer durant ce film ?!"
+157,duree,positive,un film à voir!!!
+158,scenario,negative,Un film totalement délirant et impénétrable à jeun.
+158,duree,negative,Malheureusement j'ai l'impression qu'il est impénétrable tout court.
+159,acteurs,positive,le couple ne pouvait être mieux choisi
+159,scenario,positive,"génère une forte empathie et une simplicité, une crédibilité magiques !"
+160,scenario,negative,un scénario rachitique
+160,acteurs,negative,ses acteurs hilarants (et extrêmement mauvais)
+160,realisation,negative,catastrophique en tout point
+160,musique,negative,un navet musical
+160,duree,negative,95 minutes
+161,acteurs,negative,l'absence d'un acteur Djiboutien ou Somalien pour illustrer au mieux la véracité de l'histoire
+161,scenario,negative,tous les assaillants sont mort une chose qui n'est pas vrai
+162,realisation,positive,consacrant une inoubliable figure de femme fatale
+163,scenario,negative,faire du cinéma
+163,acteurs,negative,ne sont au fond en rien insoutenables
+163,realisation,negative,prêchi-prêcha des plus limités
+163,musique,negative,dispensable
+163,image,negative,"couleurs grisonnantes, images plans-plans"
+163,duree,negative,deux heures
+164,scenario,positive,il fait partie de mon top 3 des nanars avec Hercule à New York et Starcrash.
+164,image,positive,scènes hilarantes
+165,scenario,negative,"ce que Tobe Hooper, sans coup de pouce d'institutions supérieures [l'inconscient collectif ou Spielberg], peut faire de mieux."
+165,acteurs,negative,un bidule bien fagôté
+167,scenario,positive,je pourrai parler des heures de cette aventure !
+167,acteurs,positive,je suis la petite fille qui jouait dans le rôle de Nicole !
+167,realisation,positive,c'était un 1er film en co-production franco-chinoise et ce fut un réel événement à Pékin !
+167,musique,positive,je suis heureuse que le public ait aimé ce film qui n'avait d'autres prétentions que de faire rêver !
+167,image,positive,"je détiens un DVD de ce film qui m'a été offert par un ami qui l'a trouvé sur ""EBay"""
+171,duree,negative,"je me suis arrêté au bout d'une heure, c'est-à-dire à la moitié du film"
+171,scenario,negative,le scénario est ennuyeux
+171,acteurs,negative,la plupart des acteurs sont mauvais
+171,image,negative,la photographie est nulle
+172,scenario,positive,Les fans retrouveront des références et des clichés amusants relatifs au premier film.
+172,acteurs,positive,A l'instar du feuilleton 
+173,scenario,positive,"Il nous fascine avec des scènes tantôt étranges, tantôt brutales"
+173,acteurs,positive,Isild a une présence lumineuse à l'écran
+173,realisation,positive,Benoît Jacquot est cinéaste libre. Et grand.
+173,image,positive,"Il nous fascine avec des scènes tantôt étranges, tantôt brutales"
+174,scenario,negative,"Aucun intérêt, ni sur le fond ni sur la forme."
+175,scenario,negative,"le film y passe à côté (gâcher un potentiel pareil, quand on y pense…)"
+175,realisation,negative,"lent, mou, poussif, inintéressant, bavard"
+176,scenario,positive,Claude Miller fait preuve d'une grande habileté pour s'emparer d'un genre a priori limité
+176,acteurs,positive,La confrontation entre Patrick Dewaere et Patrick Bouchitey laisse un souvenir glacial.
+178,scenario,negative,pas trop intéressant
+178,acteurs,negative,pas la même émotion
+178,realisation,negative,pas la même émotion
+178,musique,negative,très décevant
+178,image,negative,pas la même émotion
+178,duree,negative,pas la même émotion
+181,realisation,positive,grâce à une excellente mise en scène(en 3 parties)
+181,acteurs,positive,l'interprétation toujours aussi brillante de charles berling
+181,duree,neutral,"A voir, pour le plaisir mais également pour s'informer"
+182,scenario,negative,il ne se passe pas grand chose
+182,duree,negative,j'ai fini par m'ennuyer
+184,scenario,positive,un vrai suspense et un scénario élaboré
+185,scenario,negative,"Une comédie française très paresseuse,si ce n'est rebutante par son refus d'aller au-delà du vaudeville très téléfilm."
+185,acteurs,negative,"Pascal Elbé,Jean Dujardin(encore très marqué par ses tics ""un gars,une fille"")"
+185,realisation,negative,"Loin d'être sur la longueur d'ondes d'un divertissement à la Georges Lautner,"
+185,image,negative,"d'où ne peuvent se dépatouiller Pascal Elbé,Jean Dujardin(encore très marqué par ses tics ""un gars,une fille"")et Caterina Murino."
+186,realisation,positive,"Grâce à une mise en scène travaillée, on vit avec les deux personnages leurs histoires, leurs doutes, souvent empreints de silence, et leurs envies."
+186,acteurs,positive,"deux acteurs principaux, Vincent Rottiers et Ymanol Perset, qui sont vraiment authentiques."
+186,musique,positive,un super fond sonore
+188,scenario,positive,puissance poétique et évocatrice aussi saisissante que burlesque
+188,realisation,positive,puissance poétique et évocatrice aussi saisissante que burlesque
+188,image,positive,puissance poétique et évocatrice aussi saisissante que burlesque
+189,acteurs,negative,même les acteurs ne comprennent pas ce qu'ils disent
+189,realisation,negative,les effets spéciaux sont ratés
+189,image,negative,les effets spéciaux sont ratés
+190,scenario,negative,Le scénario est primitif et la mise en scène débutante.
+190,acteurs,negative,Les acteurs laissent à désirer...
+190,duree,negative,ce film ne vaut rien!
+190,image,negative,"Et si on cherche les beaux paysages qu'inspirent l'affiche, on est encore une fois déçu!"
+192,realisation,positive,Dino risi réussit une belle réalisation
+192,scenario,neutral,un scénario romantique plutôt léger
+193,scenario,positive,il est très amusant
+194,scenario,positive,comédie romantique
+195,scenario,positive,Un Blanche-Neige atypique et envoûtant.
+195,acteurs,neutral,"Lilliana (Blanche-Neige) se montre rude et rejette dame Claudia, non pas que la demoiselle soit méchante!"
+195,realisation,positive,Un conte glauque et passionnant à (re)découvrir!
+195,image,positive,En résumé un conte glauque et passionnant à (re)découvrir!
+196,scenario,negative,Une suite fade et pas intérressante.
+196,duree,negative,pas intérressante.
+197,scenario,positive,en dépit d'une interprétation inégale de la part des comédiens...
+197,musique,positive,en particulier les quelques notes savoureuses du grand Manu Dibango...
+197,realisation,positive,à une réalisation sans failles
+198,scenario,positive,harrison ford montre vraiment son coté dramatique plus que dans le fugitif encore ...
+198,duree,positive,tres beau film
+199,scenario,negative,"trame classique, histoire convenue"
+199,musique,negative,musique moche
+199,acteurs,negative,pas de jeu d'acteur
+200,scenario,positive,un bon moment de voir ces vieux nerveux
+200,acteurs,positive,la course avec un fauteuil roulant de Michèle SIMONET démontre que les petits vieux peuvent parfois retrouver la vigueur de leurs 20 ans
+200,realisation,positive,un moment très drôle (bien que dramatique)
+201,scenario,negative,les scènes de tortures se succèdent pendant 1h30
+201,duree,negative,1h30
+202,realisation,negative,"Wes Craven en tant que réalisateur (à part quelques rares coup de génie) c'est pas terrible, mais en tant que producteur c'est vraiment mauvais!!"
+203,scenario,negative,il ne se passe rien d'intéressant pendant une heure
+204,scenario,positive,Un scénario original et brillamment écrit par Bertrand Blier.
+204,acteurs,positive,l'affrontement entre les deux acteurs géniaux que sont Dujardin et Dupontel est un vrai régal.
+204,realisation,neutral,"Un peu interloqué par la scène entre Louisa et le fils de Charles, je ne l'ai peut être pas bien compris mais elle ne me semble de toute façon pas nécessaire."
+205,acteurs,positive,le duo Carrey et Daniels est epoustouflant
+207,musique,positive,"Enormissime, chinois à gogo !!!"
+208,duree,negative,le film est court est pourtant on s'ennuie
+210,realisation,negative,mise en scène médiocre
+210,acteurs,negative,prestations d'acteurs ridicules
+211,duree,negative,"Trop de questions sans réponses et d'un ennui mortel , à oublier très vite ."
+212,realisation,positive,décors somptueux
+212,acteurs,positive,Chuck Connors est très convaincant
+213,acteurs,positive,Sympathique malgré tout
+215,acteurs,positive,un Patrick Dewaere excellent dans le rôle d'un salaud brutal
+215,scenario,positive,un agréable moment de grand cinéma
+216,scenario,negative,"scénario faible sans suspense, absence de tension dramatique et d'émotion"
+216,acteurs,negative,les personnages sont des caricatures de gangsters interprétées sans aucune finesse
+218,scenario,positive,un scénario impec
+218,image,positive,une mise en image impressionniste
+218,acteurs,positive,des voix parfaites
+218,musique,positive,une poésie accessible à tous
+218,duree,neutral,une séquence introductive trés rythmée
+218,duree,positive,des très belles émotions
+219,acteurs,positive,Le personnage qui m'a le plus touché est la mère de Adam
+220,realisation,positive,visuellement
+220,scenario,neutral,pas suffit
+220,scenario,negative,décroché
+222,scenario,positive,Une fable cruelle sur la jeunesse à la fin des annèes 50 magnifiquement photographièe
+222,acteurs,positive,Claude Chabrol reprend ses deux acteurs principaux
+222,realisation,positive,rèalisèe avec des mouvements de camèras très ètudiès
+222,image,positive,magnifiquement photographièe
+224,realisation,positive,Une belle claque cinématographique !
+225,scenario,negative,L'adolescente qui connait les histoires d'irruption volcanique...
+225,acteurs,negative,La fillette n'a aucune crédibilité..
+225,realisation,negative,Un des plus mauvais film que j'ai vu.
+226,scenario,positive,histoire à laquelle nous devons faire face.
+229,scenario,positive,INDEMODABLE !!
+230,musique,positive,Ce documentaire se lit entre les lignes mêmes de Neubauten qui a composé la bande-son...
+230,image,positive,C'est saisissant comme ce phoenix ne connaît que la poussière et l'histoire de ces hommes qui naissent et qui veulent repousser les frontières à travers l'urbanisation et l'architecture.
+231,scenario,negative,Le film tombe dans une abysse de clichés et de pathos
+231,acteurs,negative,Dupontel (et je ne cite que lui parce que je n'ai pas tous les noms en têtes) est archi mauvais.
+231,duree,negative,long et complètement inutile
+232,acteurs,positive,crédible de bout en bout et très attachant
+232,realisation,positive," efficace et très bien mené , on ne ennuie pas une seconde"
+232,musique,positive,musique sont excellent
+233,scenario,negative,il fait réellement peur !
+233,acteurs,negative,on ne s'ennuie pas
+233,realisation,negative,les scènes qui font peur ne préviennent pas
+234,image,positive,magnifique décor
+235,scenario,positive,ce second épisode donne à Peter Weller l'occasion d'élargir le personnage
+235,acteurs,positive,Peter Weller
+235,image,positive,bons fx qui permettent un fight de robots très jouissif
+236,acteurs,negative,"Une palme pour le jeux d'acteur du plus mauvais gout pour Adam Baldwin,"
+236,realisation,negative,d'une mollesse décourageante.
+236,image,negative,"95% du film se passe dans une voiture (que c'est mou !),"
+236,duree,negative,"En effet, il est d'une mollesse décourageante."
+237,acteurs,negative,"la plastique de rêve de Jordana Brewster, c'est malheureusement à peu près tout ce qu'il y a à retenir!"
+238,scenario,negative,Un film qui partait d'une bonne intention .. mais là .. catastrophe...
+238,acteurs,negative,Des acteurs/actrices proprement insupportables.
+238,realisation,negative,Un film aussi ennuyeux et passionnant qu'une visite du Musée du Panier en osier.
+238,musique,negative,Un film aussi ennuyeux et passionnant qu'une visite du Musée du Panier en osier.
+238,image,negative,Des acteurs/actrices proprement insupportables.
+239,scenario,positive,"Humour, action et (un peu d') émotion sont au rendez-vous de cet inoubliable épopée"
+239,acteurs,positive,"Tomas Milian, Franco Nero et Jack Palance sous la baguette du maître Sergio Corbucci"
+239,realisation,positive,sous la baguette du maître Sergio Corbucci
+240,scenario,positive,puissance réfléchie et pourtant naïve
+240,acteurs,positive,"Belmondo, qui trouve un rôle aussi intéressant que dans les films de Melville"
+240,realisation,neutral,"Bolognini joue trop avec les personnages, parfois trop avec l'histoire"
+242,scenario,positive,un univers de stephen king retranscrit d'une facon splendide a l'écran.
+242,acteurs,positive,un super casting
+242,musique,positive,une musique des plus angoissantes
+242,realisation,positive,un super casting
+242,image,positive,un univers de stephen king retranscrit d'une facon splendide a l'écran.
+243,scenario,positive,"un film remarquable, une chronique populiste comme on n'en voit plus aujourd'hui!"
+243,acteurs,positive,inoubliable et pathètique Vera Baranovskaia
+244,scenario,negative,un scénario classique
+244,realisation,negative,mise en scène banale
+246,image,negative,Animation de mauvaise qualité par rapport à la production actuelle
+248,realisation,positive,un équilibre précis entre le style théâtral et l'expérimentation visuelle.
+248,scenario,positive,une mise en scène formidable
+248,image,positive,prenant des photos d'animaux comme représentation de l'arrêt du temps
+249,scenario,positive,"et puis un jour elle a vu, la complicité entre le patronat et le prolétariat, leur peur identique, leur but identique, leur même politique : retarder à l'infini toute révolution libre"
+250,duree,negative,DURIS
+251,scenario,negative,le scénario enchaîne trop facilement les rebondissements
+251,acteurs,neutral,le jeu des acteurs
+251,realisation,neutral,la mise en scène pour sauver le tout
+255,scenario,negative,L'histoire est prévisible
+255,realisation,negative,la mise en scène n'apporte rien au film
+255,acteurs,negative,les acteurs cassent pas des briques
+256,scenario,negative,"un scénario extrêmement limité, des situations souvent absurdes et une interprétation théâtrale."
+257,realisation,negative,le réalisateur aurait filmer un paquet de cornflex pendant 2h ca m aurait fait le meme effet.
+259,realisation,positive,"Filmer l'après, les ressentis, la psychologie et la pesanteur des sentiments et rester toujours aussi près de ses personnages n'est pas chose facile."
+259,acteurs,positive,"Ladygrey est un film maitrisé, dirigé, abouti."
+260,scenario,negative,Scénario débile
+260,realisation,negative,effets spéciaux nul
+260,duree,negative,dure deux heures
+261,scenario,negative,ce qui prouve déjà que c'était pas une réussite
+261,acteurs,negative,"pas charismatique mais pas anti héros non plus, juste vide"
+261,realisation,negative,"long à démarrer du coup on s'ennuie vite, surtout à force de nous repasser les mêmes images"
+261,musique,negative,elle est peu présente et n'amène rien
+261,image,negative,"pas de suspens ni d'effroi, des dialogues nuls et peu nombreux"
+261,duree,negative,lasse
+262,acteurs,negative,les faire-valoir d'une rhétorique ridiculement caricaturale
+262,realisation,negative,cet hymne à la bienpensance dégoulant de moraline
+263,scenario,positive,un scénario tellement bien ficelé au sein de la mafia
+263,acteurs,positive,"Jennifer Tilly [très belle prestation], Gina Gershon, Joe Pantoliano [l'homme rusé, têtu et prêt a tout pour son argent]"
+263,realisation,positive,Un thriller haletant qui mériterais d'être beaucoup plus connu
+264,scenario,negative,"destiné qu'il est à racoler le petit Français chauvin, jamais sorti de son trou."
+264,realisation,negative,commande télévisuelle bas de gamme
+265,scenario,negative,ennuyeux
+265,acteurs,negative,Claudia Cardinale
+265,realisation,negative,ennuyeux
+265,duree,negative,ennuyeux
+266,scenario,positive,scénario traite d'un sujet inédit
+266,realisation,positive,Thibault Dentel maîtrise très bien sons film
+266,image,positive,esthétique superbe
+267,scenario,positive,Roméo et Juliette peut s'adapter à toutes les sauces
+268,scenario,negative,"le scénario étant très léger, prévisible, et pas très captivant"
+268,acteurs,negative,"la fille de Winston Churchill, pas très douée"
+268,realisation,negative,le film semble surtout avoir été fait pour mettre en valeur Fred Astaire
+268,image,negative,le film s'adressera plus aux fans d'Astaire qu'à ceux de Stanley Donen
+270,scenario,positive,Un film fort et brillamment dirigé.
+270,acteurs,positive,Marina Foïs nous délivre très certainement son rôle le plus pondéré et honorable de sa carrière.
+270,realisation,positive,Un film fort et brillamment dirigé.
+271,scenario,negative,ce film trop tordu et le récit tellement décousu que l'on ne comprend rien.
+271,acteurs,negative,les acteurs ne sont pas là pour arranger les choses.
+272,scenario,negative,un film mediocre ne meriterait pas qu'on s'attarde sur lui
+272,realisation,negative,"mise en scène ennuyeuse, prises de vue fleurant l'amateurisme"
+272,image,negative,prises de vue fleurant l'amateurisme
+273,acteurs,positive,Alain Delon est excellent à ces débuts
+273,realisation,positive,Tout cela est remarquablement bien filmé
+273,image,positive,Tout cela est remarquablement bien filmé
+274,acteurs,positive,Gerard Philippe joue à la fois Méphistophélès jeune et Henri Faust jeune.
+275,scenario,positive,Une parfaite adaptation du roman éponyme
+275,image,positive,"la fin où l'on voit, d'une manière bien suggérée,les deux amants monter au ciel"
+276,acteurs,positive,lol
+277,scenario,positive,il arrivait plus ou moins à s'en sortir sans afficher trop de clichés dégoulinant de niaiseries.
+277,realisation,positive,"atteignant un degrés d'immaturité incroyable, il crée, comme un enfant innocent, une oeuvre"
+277,musique,positive,"ça, c'est bon dieu de rock'n'roll !"
+277,image,positive,"un cadre sex, drug & Rock'n'roll pendant 2h15 non-stop"
+277,duree,positive,"pas un seul temps mort, uniquement de la décadence et du ""je-m'en-foutisme"""
+278,duree,negative,"ce dessin animé est tellement lent, ridicule, laid et banal que j'ai bien fait de l'oublier fissa."
+281,scenario,positive,"Une fois le rêve concrétisé, la possibilité de ""s'échapper"" ne serait plus possible."
+282,scenario,negative,ennuyeux
+284,scenario,positive,une belle histoire
+284,duree,neutral,on ne s'ennuie pas
+285,scenario,positive,Un film qui ne va pas manquer pas de vous surprendre…
+285,acteurs,positive,Bons acteurs.
+285,realisation,positive,Pas besoin de 3D pour être bousculé et embarqué.
+285,image,positive,"On découvre Dresde, l'Allemagne à la fois si proche et si lointaine…"
+286,scenario,positive,histoire tragique d'un amour brisé par la guerre
+286,acteurs,positive,"un grand couple de cinéma, Sofia Loren et Marcello Mastroianni"
+287,scenario,negative,incompréhensible et abscons*
+287,acteurs,negative,ne pourra néanmoins faire décoller ... l'audimat !
+287,realisation,negative,N'y allez pas !!
+288,scenario,negative,le scénario est affligeant de nullité.
+288,acteurs,negative,Steve MARTIN est vraiment pitoyable.
+288,realisation,negative,Shawn LEVY (le réalisateur) convie même Jean RENO à se ridiculiser.
+289,acteurs,negative,je n'aime pas du tout Pierre Niney
+289,acteurs,positive,ELLE...Paula Beer
+289,realisation,positive,"enfin, quand on connait les raisons de la présence de Frantz..."
+290,scenario,negative,"une mise en scène hâtive, une réalisation grossière"
+290,acteurs,negative,une Michelle Yeoh une fois de plus bien fade
+290,realisation,negative,une réalisation grossière
+290,musique,negative,un John Williams qui nous crève les tympans toutes les 30 secondes
+290,image,negative,en totale contradiction avec le style épuré qu'imposerait la culture japonaise
+291,scenario,negative,"faute d'un scénario original, faute de rebondissements, et faute de dialogues captivants."
+292,scenario,negative,inférieur cependant à l'original
+293,scenario,negative,Je suis choqué de voir un tel consensus autour de ce film complaisant et narcissique
+293,acteurs,negative,complaisant et narcissique
+293,realisation,negative,complaisant et narcissique
+293,musique,negative,complaisant et narcissique
+293,image,negative,complaisant et narcissique
+293,duree,negative,complaisant et narcissique
+294,scenario,positive,"très beau film sur la vieillesse, la maladie d'Alzheimer et la douleur des enfants quant à la prise en charge des parents."
+294,acteurs,positive,"si opposés, qui se battent pour adoucir la fin de vie de leur papa chacun à leur manière."
+294,realisation,positive,très joli film !
+295,musique,positive,une bonne bande son
+296,scenario,positive,"car se déroulant dans hôpital psychiatrique, l'on peut dès lors se faire une idée de cet environnement spécial qu'est celui des meurtriers malades de toutes sortes de pathologies"
+296,realisation,positive,faut avoir de bonnes tripes pour être agent de sécurité dans de tel établissement
+297,scenario,negative,"Pendant une grande partie du début, on ne sait toujours pas de quoi ça parle ni de qui il s'agit..."
+297,acteurs,negative,Cette étoile va au pseudo voyage que Kounen nous fait!
+297,realisation,negative,"C'est ennuyeux,c'est répétitif, et ça ne nous avance en rien!"
+299,scenario,positive,plein d'inventions
+299,acteurs,positive,les personnages sont superbes de cocasserie
+299,realisation,positive,un vrai bonheur de dessin animé sans mièvrerie
+299,musique,positive,la fin est superbe
+300,acteurs,negative,Le talent de Jean Reno s'amenuise au fil du temps qui passe.

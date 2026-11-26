@@ -1,21 +1,56 @@
 
-# Virtual environments
-venv/
+# Python virtual environments
 .venv/
+venv/
+env/
+ENV/
 
-# Python cache
+
+# Python cache and compiled files
+
 __pycache__/
 *.py[cod]
+*$py.class
 
-# Jupyter
+
+# Jupyter Notebook
 .ipynb_checkpoints/
+*.ipynb_checkpoints
 
 # Environment variables and secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
 
-# Operating system
+# Model files and ML caches
+.cache/
+cache/
+models/
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+*.safetensors
+
+# Hugging Face cache
+huggingface/
+.huggingface/
+
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
 .DS_Store
 Thumbs.db
 
-# VS Code settings
+# VS Code
+
 .vscode/
+
+# Operating system
+desktop.ini

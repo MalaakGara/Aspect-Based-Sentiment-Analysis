@@ -11,7 +11,7 @@ from sklearn.metrics import precision_recall_fscore_support
 ASPECTS = ["scenario", "acteurs", "realisation", "musique", "image", "duree"]
 SENTIMENTS = ["positive", "negative", "neutral"]
 COLS = ["review_id", "aspect", "sentiment"]
-MODEL_NAME = "llama3.1:8b"
+MODEL_NAME = "llama3.2:3b"
 
 # ------------------------------------------------------------------ preprocessing
 _URL = re.compile(r"https?://\S+|www\.\S+")
